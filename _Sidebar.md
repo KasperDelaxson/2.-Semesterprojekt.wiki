@@ -3,6 +3,7 @@
 + [Logbog Skabelon](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/Logbog-Skabelon)
 
 **EG Team Online ApS**
++ [Hjemmeside](https://www.welfaretech.dk/)
 + [SENSUM](https://eg.dk/offentlig-digitalisering/eg-sensum/)
 
 **Problemformulering og Problemstillinger**
