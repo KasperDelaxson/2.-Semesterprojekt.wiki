@@ -1,8 +1,8 @@
-##Vejleder##
+**Vejleder**
 Henrik Hoffmann: Hni@ordbogen.com
 
 
-#Gruppe#
+**Gruppe**
 * Kenneth Haahr: kahaa18@student.sdu.dk
 * Ahash Mathivathan: ahmat18@student.sdu.dk
 * Malthe Petersen: malpe18@student.sdu.dk
