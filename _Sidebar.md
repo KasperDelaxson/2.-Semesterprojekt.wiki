@@ -15,4 +15,4 @@
 + [Tidsplan](https://docs.google.com/document/d/1um4wTplNyI7CHsKUoSET9s032nIMIs-kH-BdM_Afgl8/edit?ts=5c62be3f)
 
 **Logbog**
-+ [12/02-2019]()
++ [12/02-2019](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/Referat-12-2-2019)
