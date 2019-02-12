@@ -1,6 +1,6 @@
 **Kontakt info**
 + [Kontakt Info](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/Kontakt-Info)
-+ [Logbog Skabelon]()
++ [Logbog Skabelon](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/Logbog-Skabelon)
 
 **Aftaler og Projektforslag**
 + [Vejlederaftale](https://docs.google.com/document/d/1BK7MxgT8-VeM9AJUazj6qhykG2l5EieTwSIy6Hdi-_Y/edit#heading=h.xaepnfv5yibr)
