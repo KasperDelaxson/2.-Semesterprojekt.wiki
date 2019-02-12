@@ -2,12 +2,12 @@
 
 `**Referanten:**`
 
-`**Dato: **`
+`**Dato:**`
 
-`** Sted: **`
+`**Sted:**`
 * Lokale ø22-508-1
 
-`** Tilstede: **`
+`**Tilstede:**`
 
 `**Resume af møde:**`
 
