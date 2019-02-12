@@ -1,8 +1,8 @@
-## Referat template (copy paste det nedenunder):
+## Referat template:
 
-`Referanten: `
+`**Referanten:**`
 
-`# Dato: `
+`**Dato:**`
 
 `**Resume af møde:**`
 
