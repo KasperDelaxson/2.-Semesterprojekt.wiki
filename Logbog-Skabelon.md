@@ -1,8 +1,13 @@
-## Referat template:
+## Referat template (copy paste det nedenunder):
 
-`**Referanten:**`
+`Referanten: `
 
-`**Dato:**`
+`# Dato: `
+
+`## Sted:
+Lokale ø22-508-1
+
+`# Tilstede: 
 
 `**Resume af møde:**`
 
