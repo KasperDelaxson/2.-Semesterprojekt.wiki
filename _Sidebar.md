@@ -2,7 +2,7 @@
 + [Gruppe Kontakt Info](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/Kontakt-Info)
 + [Logbog Skabelon](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/Logbog-Skabelon)
 
-**EG-Online**
+**EG Team Online ApS**
 + [SENSUM](https://eg.dk/offentlig-digitalisering/eg-sensum/)
 
 **Problemformulering og Problemstillinger**
