@@ -17,10 +17,10 @@
 + [Projektforslag](https://docs.google.com/document/d/1aBBt69KqVXyWpPY0vPd0Ltlt_zKBsg979ZXgdggrRh0/edit?fbclid=IwAR3kkAGb0-1r9Nit2w22BPsCrVl12iS75PpV0XBAOw2sBVWayzjF3TsFDrA#heading=h.qrtd6qaj45s8)
 + [Tidsplan](https://docs.google.com/document/d/1um4wTplNyI7CHsKUoSET9s032nIMIs-kH-BdM_Afgl8/edit?ts=5c62be3f)
 
+**Dagsorden**
++ [26/02-2019](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/26-02---2019)
+
 **Logbog**
 + [12/02-2019](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/Referat-12-2-2019)
 + [19/02-2019](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/Referat-19-02-2019)
 + [20/02-2019](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/20-02-2019)
-
-**Dagsorden**
-+ [26/02-2019](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/26-02---2019)
