@@ -23,3 +23,4 @@
 + [20/02-2019](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/20-02-2019)
 
 **Dagsorden**
++ [26/02-2019](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/26-02---2019)
