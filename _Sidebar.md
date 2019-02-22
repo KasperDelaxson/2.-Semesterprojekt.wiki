@@ -6,8 +6,6 @@
 + [Hjemmeside](https://www.welfaretech.dk/)
 + [SENSUM](https://eg.dk/offentlig-digitalisering/eg-sensum/)
 
-**Problemformulering og Problemstillinger**
-
 **Tools**
 + [USE-Case](https://creately.com/diagram-type/use-case)
 
