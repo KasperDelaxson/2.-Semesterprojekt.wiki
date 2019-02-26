@@ -14,6 +14,7 @@
 + [Samarbejdsaftale](https://docs.google.com/document/d/1PIlXADxBCxLUlbo1sJnkZ6WBnHcpf8oHJCNOLDACVQI/edit#heading=h.7g9jiqmitlq)
 + [Projektforslag](https://docs.google.com/document/d/1aBBt69KqVXyWpPY0vPd0Ltlt_zKBsg979ZXgdggrRh0/edit?fbclid=IwAR3kkAGb0-1r9Nit2w22BPsCrVl12iS75PpV0XBAOw2sBVWayzjF3TsFDrA#heading=h.qrtd6qaj45s8)
 + [Inceptions Dokument](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/Inceptionsdokument-&-Inceptionsdokument-checkliste:)
++ [AktørListe](https://docs.google.com/document/d/12FSxTVKuwLfHOhWBbzwZ731t6mq8TO382dw7p9aK2aE/edit?fbclid=IwAR0uQtnYoGSCj-U2ZfdH6q8ZhAJXKfHPdcwyHPzLW1HuIsh0jRhw0UvCKCM)
 
 **Dagsorden**
 + [26/02-2019](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/26-02---2019)
