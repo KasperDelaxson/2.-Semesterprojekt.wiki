@@ -13,7 +13,7 @@
 + [Vejlederaftale](https://docs.google.com/document/d/1BK7MxgT8-VeM9AJUazj6qhykG2l5EieTwSIy6Hdi-_Y/edit#heading=h.xaepnfv5yibr)
 + [Samarbejdsaftale](https://docs.google.com/document/d/1PIlXADxBCxLUlbo1sJnkZ6WBnHcpf8oHJCNOLDACVQI/edit#heading=h.7g9jiqmitlq)
 + [Projektforslag](https://docs.google.com/document/d/1aBBt69KqVXyWpPY0vPd0Ltlt_zKBsg979ZXgdggrRh0/edit?fbclid=IwAR3kkAGb0-1r9Nit2w22BPsCrVl12iS75PpV0XBAOw2sBVWayzjF3TsFDrA#heading=h.qrtd6qaj45s8)
-+ [Inceptions Dokument](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/Inceptionsokument-&-Inceptionsdokument-checkliste)
++ [Inceptions Dokument](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/Inceptionsdokument-&-Inceptionsdokument-checkliste:)
 
 **Dagsorden**
 + [26/02-2019](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/26-02---2019)
