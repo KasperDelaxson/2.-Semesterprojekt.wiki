@@ -6,7 +6,6 @@
 + [Hjemmeside](https://www.welfaretech.dk/)
 + [SENSUM](https://eg.dk/offentlig-digitalisering/eg-sensum/)
 + [Spørgsmål til EG Sensum](https://docs.google.com/document/d/1XtySPWTFk0as3E0nljSZavOmJGsXp4GvGWt7Ijkz-t0/edit?fbclid=IwAR0V2vRNYzHHrM39myjPvhhnI9CS-xyxOPUGA7T-rW5d-ZBw_7qxySzT3B0)
-
 + [Noter fra mødet](https://docs.google.com/document/d/1BLJrEgvVkLBJxeth99HfuxUJwb3Jb1qApt8nQz6IsEM/edit?usp=sharing)
 
 **Tools**
