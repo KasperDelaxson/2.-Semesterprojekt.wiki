@@ -12,3 +12,5 @@
 `**Resume af møde:**`
 
 `**Action points:**`
+
+`**Næste Mødetid:**`
