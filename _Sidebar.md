@@ -7,6 +7,7 @@
 + [SENSUM](https://eg.dk/offentlig-digitalisering/eg-sensum/)
 + [Spørgsmål til EG Sensum](https://docs.google.com/document/d/1XtySPWTFk0as3E0nljSZavOmJGsXp4GvGWt7Ijkz-t0/edit?fbclid=IwAR0V2vRNYzHHrM39myjPvhhnI9CS-xyxOPUGA7T-rW5d-ZBw_7qxySzT3B0)
 + [Noter fra mødet](https://docs.google.com/document/d/1BLJrEgvVkLBJxeth99HfuxUJwb3Jb1qApt8nQz6IsEM/edit?usp=sharing)
++ [Scrum Backlog](https://docs.google.com/spreadsheets/d/1vqutKS4-wZCovmfS-kecz0vkUc8mTcir0obnCpAOxPs/edit?usp=sharing)
 
 **Tools**
 + [USE-Case](https://creately.com/diagram-type/use-case)
