@@ -6,8 +6,8 @@
 + [Hjemmeside](https://www.welfaretech.dk/)
 + [SENSUM](https://eg.dk/offentlig-digitalisering/eg-sensum/)
 + [Spørgsmål til EG Sensum](https://docs.google.com/document/d/1XtySPWTFk0as3E0nljSZavOmJGsXp4GvGWt7Ijkz-t0/edit?fbclid=IwAR0V2vRNYzHHrM39myjPvhhnI9CS-xyxOPUGA7T-rW5d-ZBw_7qxySzT3B0)
-+ [Spørgsmål til EG Sensum 2](https://docs.google.com/document/d/1o2HNNsKn2nN5HZ40UlgEU75-O0YhIE-4MBcY0PgLzm4/edit)
 + [Noter fra mødet](https://docs.google.com/document/d/1BLJrEgvVkLBJxeth99HfuxUJwb3Jb1qApt8nQz6IsEM/edit?usp=sharing)
++ [Spørgsmål til EG Sensum 2](https://docs.google.com/document/d/1o2HNNsKn2nN5HZ40UlgEU75-O0YhIE-4MBcY0PgLzm4/edit)
 + [Scrum Backlog](https://docs.google.com/spreadsheets/d/1vqutKS4-wZCovmfS-kecz0vkUc8mTcir0obnCpAOxPs/edit?usp=sharing)
 + [Story tasks](https://docs.google.com/document/d/1KRe6HokMON3ZxaRoFs40YAEKhzYtJDShXQwcq8tcijc/edit)
 
