@@ -42,3 +42,4 @@
 + [26/03-2019 - Kenneth](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/Logbog-26-03-2019)
 + [27/03-2019 - Kasper](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/27-03-2019)
 + [01/04-2019 - Ahash](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/01-04-2019)
++ [23/04-2019 - Kenneth] (https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/Logbog-23-04-2019)
