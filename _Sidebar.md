@@ -22,6 +22,7 @@
 + [Inceptions Dokument](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/Inceptionsdokument-&-Inceptionsdokument-checkliste:)
 + [AktørListe](https://docs.google.com/document/d/12FSxTVKuwLfHOhWBbzwZ731t6mq8TO382dw7p9aK2aE/edit?fbclid=IwAR0uQtnYoGSCj-U2ZfdH6q8ZhAJXKfHPdcwyHPzLW1HuIsh0jRhw0UvCKCM)
 + [DIGI-DAGBOG - Rapport](https://docs.google.com/document/d/1bNU0DB90Dzid7aqNBqQgdgl_FgY33-fqND_ZQQdGYqA/edit?usp=sharing)
++ [Rapport kontrolskema](https://docs.google.com/document/d/1uO-AoquL5kSzvAxS7YTdRhFJoNyJp0A2M5I8kjVRmOc/edit)
 
 **Poster Session**
 + [Poster 3/19/2019](https://docs.google.com/document/d/1wO-dOtEX9fafSd5dywpvC2g7O7pv9VGMF2P0GY6xAhg/edit?usp=sharing)
