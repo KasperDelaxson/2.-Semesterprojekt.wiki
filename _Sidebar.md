@@ -48,4 +48,4 @@
 + [07/05-2019 - Kasper](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/Referat-07-05-2019)
 + [21/05-2019 - Kasper](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/Referat-21-05-2019)
 + [23/05-2019 - Kenneth](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/Logbog-23-05-2019)
-+ [24/05-2019 - Ahash](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/Logbog-23-05-2019)
++ [24/05-2019 - Ahash](https://github.com/KasperDelaxson/2.-Semesterprojekt/wiki/Logbog-24-05-2019)
